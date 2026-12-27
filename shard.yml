@@ -1,0 +1,10 @@
+name: ara5191
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital Farming Games Organizer — digital farming games organizer with cards, collections, records and shared responsibilities (ARA 5191, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5191:
+    main: src/main.cr
