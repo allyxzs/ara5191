@@ -1,0 +1,33 @@
+{
+ "n": 5191,
+ "name": "Digital Farming Games Organizer",
+ "function": "digital farming games organizer with cards, collections, records and shared responsibilities",
+ "palette": "#7400b8",
+ "layout": "console",
+ "port": 51910,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  24.0,
+  2.67,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (digital farm seasons)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 98 V58 M60 58 q-22 2-26-20 q20-2 26 12 M60 52 q22 2 26-20 q-20-2-26 12\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M24 98 h72 M32 108 h56\" stroke=\"#7400b8\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"28\" r=\"9\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"5\"/></svg>"
+}
